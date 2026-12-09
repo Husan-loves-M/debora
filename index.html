@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devolper</title>
+    <link rel="stylesheet" href="./main.css">
+
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--header-bg, rgba(15, 15, 20, 0.85));
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+        }
+
+        section[id] {
+            scroll-margin-top: 90px;
+        }
+    </style>
+
+</head>
+
+<script>
+    document.querySelectorAll('[data-scroll]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var target = document.querySelector(btn.dataset.scroll);
+            if (target) target.scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+</script>
+
+<body>
+
+
+    <header>
+        <div class="container">
+            <div class="wrapper">
+
+
+                <a href="#home"><img width="100px" src="./images/HUSAN IT Solutions.png" alt="logo"></a>
+
+                <nav class="navbar">
+                    <a class="ah" href="#men-haqimda">Men haqimda</a>
+                    <a class="ah" href="#oilam">Oilam</a>
+                    <a class="ah" href="#dostlarim">Dostlarim</a>
+                    <a class="ah" href="#loyihalarim">Loyihalarim</a>
+                    <a class="ah" href="#boglanish">Men bilan boglanish</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- men-haqimda1 -->
+        <section id="home">
+            <div class="container">
+                <div class="men">
+
+
+                    <div class="menin">
+                        <h1 class="hero-title">
+                            Salom, men<br />
+                            <span>Husan</span> — Devolper
+                        </h1>
+                        <button class="m6-chip" type="button" aria-label="Apple M6">
+                            <span class="m6-chip__tilt">
+                                <span class="m6-chip__face">
+                                    <span class="m6-chip__die"></span>
+                                    <span class="m6-chip__mark">
+                                        <img class="my-img" src="./images/husan.jpg" alt="">
+                                        <span class="m6-chip__name">M6</span>
+                                    </span>
+                                    <span class="m6-chip__glare"></span>
+                                </span>
+                                <span class="m6-chip__spark"></span>
+                                <span class="m6-chip__spark"></span>
+                            </span>
+                            <span class="m6-chip__zones">
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                                <span class="m6-chip__zone"></span>
+                            </span>
+                            <svg class="m6-chip__defs" aria-hidden="true">
+                                <filter id="m6-chip-grain" x="0" y="0" width="100%" height="100%">
+                                    <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="7"
+                                        result="noise"></feTurbulence>
+                                    <feColorMatrix in="noise" type="saturate" values="0" result="mono"></feColorMatrix>
+                                    <feComposite in="SourceGraphic" in2="mono" operator="arithmetic" k2="1" k3="0.62"
+                                        k4="-0.31" result="speck"></feComposite>
+                                    <feComposite in="speck" in2="SourceGraphic" operator="in"></feComposite>
+                                </filter>
+                            </svg>
+                        </button>
+                    </div>
+
+
+
+
+
+
+                    <div class="typewriter-wrap">
+                        <span id="typewriter"></span><span class="cursor"></span>
+                    </div>
+                    <p class="hero-desc">
+                        Zamonaviy veb-ilovalar va dast
+                        uriy yechimlar yaratishga ixtisoslashgan <br>
+                        yoshdashlik dasturchiman. Kodim bilan muammolarni hal qilaman,<br>
+                        g'oyalarni hayotga keltiraman.
+                    </p>
+
+                    <a class="ah" href="#loyihalarim">
+                        <div class="btr">
+                            <button class="btn">
+                                <span class="text">Loyihalarni korish</span>
+                            </button>
+                    </a>
+
+                    <a class="ah" href="#boglanish">
+                        <button class="btn">
+                            <span class="text">Men bilan boglanish</span>
+                        </button>
+                    </a>
+                </div>
+
+            </div>
+            </div>
+        </section>
+
+
+
+        <!-- men haqimda2 -->
+        <section id="men-haqimda">
+            <div class=" container">
+                <div class="menhaqimda">
+
+                    <h3 class="menhaqim">Men Haqimda</h3>
+
+                    <h1 class="ism">Ravshanov Husan</h1>
+
+                    <div class="qisqacha">
+
+                        <div class="card-container">
+                            <div class="card">
+                                <div class="img-content">
+                                    <img class="my-img" src="./images/rvwnv_h.jpg" alt="husan">
+                                </div>
+                                <div class="content">
+                                    <p class="heading"></p>
+                                    <p class="headin">
+                                        Men Ravshanov Husan 25.02.2012-yilda tugilganman.
+                                        282-sonli maktabning 9-sinifida oqiyman. PDP Junior va Everest oquv markazida
+                                        talim olaman.
+                                        Qo'l jangi sport turi bilan shugullanaman.7ta musobaqada qatnashib,6tasida
+                                        goliblikni qolga kiritganman.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="texno">
+                                Men — zamonaviy veb texnologiyalari bilan ishlashni yaxshi <br>
+                                ko'radigan, haqiqiy muammolarga real yechimlar topishga intiluvchi <br>
+                                dasturchi. Yashnabod tumani 282-sonli o'rta ta'lim maktabida talim
+                                olaman.
+                            </p>
+                            <p class="texno">
+                                Frontend va backend texnologiyalarini birlashtirib, <br>
+                                foydalanuvchilarga qulay, tezkor va chiroyli ilovalar yarataman. <br>
+                                Hamisha o'rganish va o'sishga tayyor bo'laman.
+                            </p>
+                            <p class="texno">
+                                Bo'sh vaqtimda yangi texnologiyalarni o'rganaman, ochiq manba <br>
+                                loyihalariga hissa qo'shaman va sport bilan shug'ullanaman.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- oilam haqida -->
+        <section id="oilam">
+            <div class="container">
+                <div class="oilamhaqida">
+
+
+
+                    <!-- adajonim -->
+
+                    <h3 class="menhaqim">oilam</h3>
+
+                    <h1 class="ism">Abdujalilov Rustam</h1>
+
+                    <div class="qisqacha">
+
+                        <div class="card-container">
+
+                            <div class="card">
+
+                                <div class="img-content">
+                                    <img class="my-familiy" src="./images/adam.jpg" alt="adajonim">
+                                </div>
+
+                                <div class="content">
+
+                                    <p class="heading">Adajonim</p>
+                                    <p class="headin">
+                                        Otam-Abdujalilov Rustam Ravshanovich 1981-yil
+                                        Toshkent Shahrida,ziyolilar oilasida tugilganlar.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="oila">
+                            Otam Toshkent Davlat Yuridik Universitetini tamomlab <br>
+                            24yil Ichki Ishlar Vazirligida faoliyat yuritganlar. <br>
+                            Hozirda "Debora Ceramica" firmasida ish boshqaruchi lavozimida ishlaydilar. <br>
+
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- oyijonim -->
+
+                    <h1 class="ism">Abdujalilova Feruza</h1>
+
+                    <div class="qisqacha">
+
+
+                        <p class="oila">
+                            Onam Toshkent Davlat Pedagogika Universitetining <br> Defektologiya fakultetida
+                            tahsil
+                            olganlar.
+                            <br>
+                            Hozirda 103-sonli aqli zayif bolalar maktab-internatida <br> pedagog bolib
+                            ishlaydilar.
+                        </p>
+
+
+                        <div class="card-container">
+
+                            <div class="card">
+
+                                <div class="img-content">
+                                    <img class="my-familiy" src="./images/oyim.jpg" alt="oyijonim">
+                                </div>
+                                <div class="content">
+
+                                    <p class="heading">Oyijonim</p>
+                                    <p class="headin">
+                                        Onam-Abdujalilova Feruza Mehmonaliyevna 1982-yil
+                                        Toshkent Shahrida, ziyolilar oilasida tugilganlar.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                    </div>
+
+
+                    <!-- fotima -->
+
+                    <h1 class="ism">Ravshanova Fotima</h1>
+
+                    <div class="qisqacha">
+
+                        <div class="card-container">
+
+                            <div class="card">
+
+                                <div class="img-content">
+                                    <img class="my-familiy" src="./images/fotima.jpg" alt="fotima">
+                                </div>
+                                <div class="content">
+
+                                    <p class="heading">Fotima</p>
+                                    <p class="headin">
+                                        Ravshanova Fotima Rustam qizi 2012 yil
+                                        Toshkent Shahrida,ziyolilar oilasida tugilgan.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="oila">
+                            Fotima Toskent Shahar Yashnobod tumanining <br>
+                            282-sonli o'rta ta'lim maktabining 9-sinfida o'qiydi. <br>
+                            Fotima bo'sh vaqtida ingiliz tilini organish maqsadida <br>
+                            "EVEREST" o'quv markaziga boradi va uy ishlarida oyijonimga yordam beradi.
+                        </p>
+
+                    </div>
+
+
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Gruhdoshlarim -->
+        <section id="dostlarim">
+            <div class="container">
+                <div class="F16-gruh">
+
+                    <h3 class="menhaqim">Gruhdoshlarim</h3>
+
+                    <div class="gruhdoshlarim">
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Oxunjon Otoychixonov</div>
+                            <div class="classmate-spec">Frontend</div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Gayrullayev Sardor</div>
+                            <div class="classmate-spec">Frontend </div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Quranboyev Bexruz</div>
+                            <div class="classmate-spec">Frontend </div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Taxirov Umarjon</div>
+                            <div class="classmate-spec">Frontend</div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Otanazarov Shoxruz</div>
+                            <div class="classmate-spec">Frontend </div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Roziqulov Murodjon</div>
+                            <div class="classmate-spec">Frontend</div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Pulatov muhammadmustafo</div>
+                            <div class="classmate-spec">Frontend</div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Kamoldinov Mashhurbe</div>
+                            <div class="classmate-spec">Frontend</div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Rutamjonov Azizjon</div>
+                            <div class="classmate-spec">Frontend</div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Safarov Dilnur</div>
+                            <div class="classmate-spec">Frontend</div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Taxirova Parizoda</div>
+                            <div class="classmate-spec">Frontend</div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Alimjonova Dilorom</div>
+                            <div class="classmate-spec">Frontend</div>
+                        </div>
+
+
+                        <div class="classmate-card">
+                            <div class="classmate-avatar">👩‍💻</div>
+                            <div class="classmate-name">Roziqulova Munisabonu</div>
+                            <div class="classmate-spec">Frontend</div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- men yaratkan loyihalarim -->
+        <section id="loyihalarim">
+            <div class="conteiner">
+                <div class="loyiha">
+
+
+                    <h1 class="loyihalar">Loyihalarim</h1>
+
+                    <div class="loyihalarim">
+                        <div class="card1">
+                            <img class="my-project" src="./images/mani-saytim-mashina.jpg" alt="">
+                            <i></i>
+                        </div>
+
+
+                        <div class="card1">
+                            <img class="my-project" src="./images/putishestviya.png" alt="">
+                            <i></i>
+                        </div>
+
+
+
+                        <div class="card1">
+                            <img class="my-project" src="./images/divan-sayt.png" alt="">
+                            <i></i>
+                        </div>
+
+
+
+
+                        <div class="card1">
+                            <img class="my-project" src="./images/platform.png" alt="">
+                            <i></i>
+                        </div>
+
+                        <div class="card1 platform">
+                            <img class="my-project" src="./images/xadra.jpg" alt="">
+                            <i></i>
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+
+
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- forms -->
+        <section id="boglanish">
+            <div class="container">
+                <div class="emailpas">
+                    <!-- From Uiverse.io by JkHuger -->
+
+                    <p class="gaplash">Gaplashaylik</p>
+                    <h2 class="boglan">Men bilan <span>bog'lanish</span></h2>
+
+                    <h3 class="aloqa">Aloqaga chiqing</h3>
+                    <p class="hamkorlik">
+                        Yangi loyiha, hamkorlik yoki shunchaki salom demoqchi <br> bo'lsangiz —
+                        xabar yuboring! 24 soat ichida javob beraman.
+                    </p>
+
+                    <div class="ohirgi-qisim">
+
+                        <div class="btuta">
+                            <button data-label="Register" class="rainbow-hover">
+                                <i class="kickinaro">EMAIL</i>
+                                <span class="sp">ravshanovhusan8182@gmail.com</span>
+                            </button>
+
+                            <button data-label="Register" class="rainbow-hover">
+                                <i class="kickinaro">TELEGRAM</i>
+                                <span class="sp">@RVWNV_H</span>
+                            </button>
+
+                            <button data-label="Register" class="rainbow-hover">
+                                <i class="kickinaro">TELEFON</i>
+                                <span class="sp">+998 98 364 45 15</span>
+                            </button>
+
+                            <button data-label="Register" class="rainbow-hover">
+                                <i class="kickinaro">MANZIL</i>
+                                <span class="sp">Toskent,O'zbekiston</span>
+                            </button>
+
+
+                        </div>
+
+
+
+                        <!-- gmail -->
+                        <form class="form">
+                            <p class="title">Register </p>
+                            <p class="message">Signup now and get full access to our app. </p>
+                            <div class="flex">
+                                <label>
+                                    <input class="input" type="text" placeholder="" required="">
+                                    <span>Firstname</span>
+                                </label>
+
+                                <label>
+                                    <input class="input" type="text" placeholder="" required="">
+                                    <span>Lastname</span>
+                                </label>
+                            </div>
+
+                            <label>
+                                <input class="input" type="email" placeholder="" required="">
+                                <span>Email</span>
+                            </label>
+
+                            <label>
+                                <input class="input" type="password" placeholder="" required="">
+                                <span>Password</span>
+                            </label>
+                            <label>
+                                <input class="input" type="password" placeholder="" required="">
+                                <span>Confirm password</span>
+                            </label>
+                            <button class="submit">Submit</button>
+                            <p class="signin">Already have an acount ? <a href="#">Signin</a> </p>
+                        </form>
+
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+    </main>
+
+</body>
+
+</html>
